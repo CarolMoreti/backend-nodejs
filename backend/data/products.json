@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1756293760888",
+    "nome": "giovanna",
+    "preco": 1e+29,
+    "descricao": "giovanna",
+    "categoria": "Casa",
+    "imagem": "https://drive.google.com/file/d/10XXStKZdIGKqjRLBSPI85h5UE2zWV-6-/view?usp=sharing",
+    "createdAt": "2025-08-27T11:22:40.888Z",
+    "updatedAt": "2025-08-27T11:35:09.922Z"
+  },
+  {
+    "id": "1756293905474",
+    "nome": "giovanna insta",
+    "preco": 99999,
+    "descricao": "haha insta da gi",
+    "categoria": "Eletrônicos",
+    "imagem": "https://drive.google.com/file/d/1dhi2nwqk9gq2hp1PCHnEF_1I6g3zEzzF/view?usp=sharing",
+    "createdAt": "2025-08-27T11:25:05.474Z",
+    "updatedAt": "2025-08-27T11:25:05.474Z"
+  }
+]
